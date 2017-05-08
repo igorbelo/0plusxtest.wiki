@@ -28,7 +28,7 @@ You use `POST` when you pretend to create a file resource. In this case an examp
 ```
 You can hit this endpoint using multipart form data as well so the image doesn't need to be base64 encoded.
 
-Remember that for `POST` requests you need to be authenticated with `Basic Authentication` as described here.
+Remember that for `POST` requests you need to be authenticated with `Basic Authentication` as described [here](https://github.com/igorbelo/0plusxtest/wiki/Authentication).
 
 ### PUT `/api/files/<pk>/`
 You use `PUT` when you want to perform changes in an existing resource. The `<pk>` represents the resource that you want to change. An example of request:
